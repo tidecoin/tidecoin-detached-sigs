@@ -7,10 +7,10 @@ It must not contain private signing keys or Apple API credentials.
 Builder checksum attestations are maintained separately in
 [tidecoin/guix.sigs](https://github.com/tidecoin/guix.sigs).
 
-## 1.0.0rc1
+## 1.0.0rc2
 
-- Source tag: `v1.0.0rc1`
-- Source commit: `9820eb011630fdac2bea90147ea9b08312cfd3d9`
+- Source tag: `v1.0.0rc2`
+- Source commit: `7d653be5d24e73b49d101578afb33d8d7a889c1d`
 - Included platform: macOS Apple Silicon (`arm64-apple-darwin`)
 - Signature paths: `osx/arm64-apple-darwin/`
 
