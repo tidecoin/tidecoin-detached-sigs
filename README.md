@@ -7,17 +7,19 @@ It must not contain private signing keys or Apple API credentials.
 Builder checksum attestations are maintained separately in
 [tidecoin/guix.sigs](https://github.com/tidecoin/guix.sigs).
 
-## 1.0.0rc2
+## 1.0.0rc3
 
-- Source tag: `v1.0.0rc2`
-- Source commit: `7d653be5d24e73b49d101578afb33d8d7a889c1d`
+- Source tag: `v1.0.0rc3`
+- Source commit: `ffed4e92e60ff2de30361648a71cba64531f9077`
 - Included platform: macOS Apple Silicon (`arm64-apple-darwin`)
 - Signature paths: `osx/arm64-apple-darwin/`
 
 The signatures were applied successfully to copies of the matching Guix-built
-application and all ten standalone executables with the Guix-provided signapple.
-The app's notarization ticket is included. Verify the final packaged application
-on macOS before distribution.
+rc3 application and all ten standalone executables with the Guix-provided
+signapple on Linux. The app's notarization ticket is included. Verification of
+the final assembled package on macOS remains pending and must be completed
+before distribution. Windows packages remain unsigned; this release contains
+no Windows code-signing payloads.
 
 Use Tidecoin's `contrib/guix/guix-codesign` with this repository supplied through
 `DETACHED_SIGS_REPO` and `HOSTS=arm64-apple-darwin`. The script uses the committed
